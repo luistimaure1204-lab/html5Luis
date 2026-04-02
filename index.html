@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment form example Luis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="index.css" />
+</head>
+<body class="bg-white py-5">
+
+    <div class="container">
+        <div class="card mx-auto shadow-sm" style="max-width: 1000px;">
+            <div class="card-header py-3">
+                <h2 class="h3 mb-0 fw-semibold">Payment form example</h2>
+            </div>
+
+            <div class="card-body p-4">
+                <div class="alert alert-danger mb-4" role="alert" style="background-color: #f8d7da; color: #842029; border: 1px solid #f5c2c7;">
+                    Some fields are missing
+                </div>
+
+                <form class="row g-3 needs-validation" novalidate>
+                    <div class="col-md-5">
+                        <label for="card" class="form-label fw-medium">Card #</label>
+                        <input type="text" class="form-control" id="card" placeholder="XXXXXXXXXXXXXXXX" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="cvc" class="form-label fw-medium">CVC #</label>
+                        <input type="text" class="form-control" id="cvc" placeholder="0000" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="amount" class="form-label fw-medium">Amount</label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-transparent border-end-0 fw-bold">$</span>
+                            <input type="number" class="form-control border-start-0" id="amount" placeholder="Amount" required>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="firstname" class="form-label fw-medium">First Name</label>
+                        <input type="text" class="form-control" id="firstname" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="lastname" class="form-label fw-medium">Last Name</label>
+                        <input type="text" class="form-control" id="lastname" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="city" class="form-label fw-medium">City</label>
+                        <input type="text" class="form-control" id="city" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="state" class="form-label fw-medium">State</label>
+                        <select id="state" class="form-select" required>
+                            <option selected disabled value="">Pick a state</option>
+                            <option>State 1</option>
+                            <option>State 2</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="zip" class="form-label fw-medium">Postal Code</label>
+                        <input type="text" class="form-control" id="zip" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-medium d-block">We accept:</label>
+                        <div class="payment-methods-bg">
+                            <div class="form-check form-check-inline m-0">
+                                <input class="form-check-input" type="radio" name="pay" id="m" checked>
+                                <label class="form-check-label" for="m"><i class="fa-brands fa-cc-mastercard fa-lg"></i></label>
+                            </div>
+                            <div class="form-check form-check-inline m-0">
+                                <input class="form-check-input" type="radio" name="pay" id="v">
+                                <label class="form-check-label" for="v"><i class="fa-brands fa-cc-visa fa-lg"></i></label>
+                            </div>
+                            <div class="form-check form-check-inline m-0">
+                                <input class="form-check-input" type="radio" name="pay" id="d">
+                                <label class="form-check-label" for="d"><i class="fa-brands fa-cc-diners-club fa-lg"></i></label>
+                            </div>
+                            <div class="form-check form-check-inline m-0">
+                                <input class="form-check-input" type="radio" name="pay" id="a">
+                                <label class="form-check-label" for="a"><i class="fa-brands fa-cc-amex fa-lg"></i></label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="msg" class="form-label fw-medium">Message</label>
+                        <textarea class="form-control" id="msg" rows="4"></textarea>
+                        <div class="custom-form-text">Add any notes here.</div>
+                    </div>
+                </form>
+            </div>
+
+            <div class="card-footer bg-light border-top-0 py-3 text-end">
+                <button type="button" class="btn btn-secondary px-3 me-1" style="background-color: #6c757d;">Cancel</button>
+                <button type="submit" class="btn btn-primary px-3" style="background-color: #0d6efd;">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
